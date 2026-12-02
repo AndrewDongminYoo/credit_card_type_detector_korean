@@ -21,6 +21,7 @@ lint:
       commands:
         - name: upgrade
           enabled: true
+          cache_results: false
     - name: osv-scanner
       commands:
         - name: scan
@@ -53,7 +54,7 @@ lint:
     - dart
   enabled:
     - actionlint@1.7.12
-    - checkov@3.4.11
+    - checkov@3.4.14
     - cspell@10.6.0
     - git-diff-check
     - markdownlint@0.50.1
@@ -61,7 +62,7 @@ lint:
     - pinact@4.1.1!
     - prettier@3.10.1
     - shellcheck@0.11.0
-    - shfmt@3.14.1
+    - shfmt@3.15.0
     - svgo@4.1.0
     - trufflehog@3.100.1
     - yamllint@1.38.0
